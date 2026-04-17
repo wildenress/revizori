@@ -1,0 +1,42 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* fare-alert dark theme defaults (overridden by Dashboard via <style> injection) */
+  --bg: #0b1020;
+  --bg-2: #0f1530;
+  --panel: #141a36;
+  --panel-2: #1a2145;
+  --border: #222a54;
+  --border-soft: #1e2648;
+  --text: #e7ebff;
+  --text-dim: #9aa3c7;
+  --text-faint: #6a7299;
+  --accent: #ff5a4a;
+  --accent-2: #ff8464;
+  --accent-soft: rgba(255,90,74,0.12);
+  --ok: #4ade80;
+  --warn: #f7b955;
+  --bad: #ff5a4a;
+  --cold: #60a5fa;
+
+  /* legacy landing/auth vars */
+  --navy: #0f1124;
+  --navy-mid: #181b35;
+  --navy-light: #222645;
+  --blue: #3b7ef8;
+  --blue-light: #6fa0ff;
+  --green: #34d17a;
+  --text-muted: rgba(255,255,255,0.45);
+  --border-hover: rgba(255,255,255,0.15);
+  --input-bg: rgba(255,255,255,0.05);
+  --input-bg-focus: rgba(59,126,248,0.08);
+}
+
+html, body, #root {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
